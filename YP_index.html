@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yashoda Parthasarthy | Links</title>
+    <meta name="description" content="Writer, director and motion designer. Co-founder of Plexus Motion, Mumbai. Title sequences for Sacred Games, Raman Raghav 2.0 and Angry Indian Goddesses.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%231e1e1e'/%3E%3Ctext%20x='32'%20y='44'%20font-family='Inter,Segoe%20UI,Helvetica,Arial,sans-serif'%20font-size='29'%20font-weight='700'%20letter-spacing='0.5'%20fill='%23ffffff'%20text-anchor='middle'%3EYP%3C/text%3E%3C/svg%3E">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            font-feature-settings: 'cv05' 1, 'cv11' 1, 'ss01' 1;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+            background: #121212;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 680px;
+            width: 100%;
+            padding: 24px;
+        }
+
+        .profile-section {
+            text-align: center;
+            margin-bottom: 32px;
+            animation: fadeIn 0.6s ease-in;
+        }
+
+        .profile-image {
+            display: block;
+            width: 112px;
+            height: 112px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            border: 3px solid #2a2a2a;
+            background: #1e1e1e;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .profile-title {
+            color: #ffffff;
+            font-size: clamp(26px, 5vw, 32px);
+            font-weight: 700;
+            line-height: 1.15;
+            letter-spacing: -0.025em;
+            margin-bottom: 6px;
+        }
+
+        .profile-role {
+            color: #8a8a8a;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            margin-bottom: 14px;
+        }
+
+        .profile-bio {
+            color: #b3b3b3;
+            font-size: 15.5px;
+            font-weight: 400;
+            line-height: 1.6;
+            letter-spacing: -0.005em;
+            max-width: 46ch;
+            margin: 0 auto 8px;
+            text-wrap: pretty;
+        }
+
+        .links-section {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-button {
+            background: #1e1e1e;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 16px 24px;
+            border-radius: 12px;
+            font-weight: 500;
+            font-size: 15.5px;
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid #2a2a2a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            animation: slideUp 0.6s ease-in;
+            animation-fill-mode: both;
+        }
+
+        .link-button:hover {
+            transform: translateY(-2px);
+            background: #2a2a2a;
+            border-color: #3a3a3a;
+        }
+
+        .link-button:active {
+            transform: translateY(0);
+        }
+
+        .link-icon {
+            font-size: 20px;
+            line-height: 1;
+            flex-shrink: 0;
+            opacity: 0.85;
+        }
+
+        /* Inline SVG marks for logos the icon font does not ship */
+        svg.link-icon {
+            width: 20px;
+            height: 20px;
+            display: block;
+            fill: currentColor;
+        }
+
+        .social-icon svg {
+            width: 19px;
+            height: 19px;
+            display: block;
+            fill: currentColor;
+        }
+
+        /* Animation delays for staggered effect */
+        .link-button:nth-child(1) { animation-delay: 0.1s; }
+        .link-button:nth-child(2) { animation-delay: 0.2s; }
+        .link-button:nth-child(3) { animation-delay: 0.3s; }
+        .link-button:nth-child(4) { animation-delay: 0.4s; }
+        .link-button:nth-child(5) { animation-delay: 0.5s; }
+        .link-button:nth-child(6) { animation-delay: 0.6s; }
+        .link-button:nth-child(7) { animation-delay: 0.7s; }
+        .link-button:nth-child(8) { animation-delay: 0.8s; }
+        .link-button:nth-child(9) { animation-delay: 0.9s; }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 32px;
+            animation: fadeIn 1s ease-in;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: #1e1e1e;
+            border: 1px solid #2a2a2a;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 20px;
+        }
+
+        .social-icon:hover {
+            background: #2a2a2a;
+            border-color: #3a3a3a;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666666;
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 16px;
+            }
+
+            .profile-image {
+                width: 96px;
+                height: 96px;
+            }
+
+            .profile-role {
+                font-size: 11px;
+                letter-spacing: 0.12em;
+            }
+
+            .profile-bio {
+                font-size: 14.5px;
+            }
+
+            .link-button {
+                padding: 14px 18px;
+                font-size: 14.5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Profile Section -->
+        <div class="profile-section">
+            <img src="assets/Yashoda.jpg" alt="Yashoda Parthasarthy" class="profile-image" width="112" height="112">
+            <h1 class="profile-title">Yashoda Parthasarthy</h1>
+            <p class="profile-role">Writer · Director · Creative Director</p>
+            <p class="profile-bio">
+                Co-founder of Plexus Motion, Mumbai. Title sequences for Farzi, Ponniyin Selvan, Guilty, Decoupled. Writer and Director for Aakhri Ride.
+            </p>
+        </div>
+
+        <!-- Links Section -->
+        <div class="links-section">
+            <a href="https://www.plexusmotion.com" class="link-button">
+                <i class="mdi mdi-web link-icon"></i>
+                <span>Plexus Motion</span>
+            </a>
+
+            <a href="https://www.lastride.film" class="link-button">
+                <i class="mdi mdi-film link-icon"></i>
+                <span>Plexus Motion Pictures</span>
+            </a>
+
+            <a href="https://www.behance.net/Yashodaparth" class="link-button">
+                <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z"/></svg>
+                <span>Portfolio on Behance</span>
+            </a>
+
+            <a href="https://vimeo.com/yashodaparth" class="link-button">
+                <i class="mdi mdi-vimeo link-icon"></i>
+                <span>Showreel and films on Vimeo</span>
+            </a>
+
+            <a href="https://vimeo.com/plexusmotion" class="link-button">
+                <i class="mdi mdi-movie-open link-icon"></i>
+                <span>Plexus Motion studio work</span>
+            </a>
+
+            <a href="https://www.youtube.com/@plexus.motion" class="link-button">
+                <i class="mdi mdi-youtube link-icon"></i>
+                <span>Plexus Motion on YouTube</span>
+            </a>
+
+            <a href="https://www.artofthetitle.com/designer/yashoda-parthasarthy/" class="link-button">
+                <i class="mdi mdi-format-title link-icon"></i>
+                <span>Art of the Title profile</span>
+            </a>
+
+            <a href="https://www.imdb.com/name/nm7642625/" class="link-button">
+                <i class="mdi mdi-filmstrip link-icon"></i>
+                <span>Filmography on IMDb</span>
+            </a>
+
+            <a href="https://www.instagram.com/writtenbyyashoda/" class="link-button">
+                <i class="mdi mdi-pencil link-icon"></i>
+                <span>Writing: @writtenbyyashoda</span>
+            </a>
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="social-links">
+            <a href="https://www.instagram.com/yashoda.plexus/" class="social-icon" aria-label="Instagram"><i class="mdi mdi-instagram"></i></a>
+            <a href="https://x.com/yashoda_plexus" class="social-icon" aria-label="X"><i class="mdi mdi-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/yashoda-parthasarthy-210b2078/" class="social-icon" aria-label="LinkedIn"><i class="mdi mdi-linkedin"></i></a>
+            <a href="https://www.behance.net/Yashodaparth" class="social-icon" aria-label="Behance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z"/></svg></a>
+            <a href="https://vimeo.com/yashodaparth" class="social-icon" aria-label="Vimeo"><i class="mdi mdi-vimeo"></i></a>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2026 Yashoda Parthasarthy</p>
+        </div>
+    </div>
+</body>
+</html>
